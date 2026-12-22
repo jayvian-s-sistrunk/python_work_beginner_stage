@@ -59,7 +59,7 @@ def linear_search(lst, value): #O(n)
   return False #if none of them match, then return false
 
 def binary_search(lst, value, low = 0, high = None): #O(log(n)) the list must be sorted for binary to work
-  high = len(lst) - 1 if not high else high #if high does not already have a value, give it one
+  high = len(lst) - 1 if high is None else high #if high does not already have a value, give it one
   midpoint = (low + high) // 2 #take the midpoint
   
   if low > high: #if lower is greater than high, no value was ever found so false
